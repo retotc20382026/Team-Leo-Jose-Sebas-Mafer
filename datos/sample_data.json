@@ -1,0 +1,534 @@
+{
+  "nodos": [
+    {
+      "id": 1,
+      "lat": 19.2925,
+      "lon": -99.6569,
+      "nombre": "Palacio de Gobierno"
+    },
+    {
+      "id": 2,
+      "lat": 19.291,
+      "lon": -99.658,
+      "nombre": "Catedral de Toluca"
+    },
+    {
+      "id": 3,
+      "lat": 19.2885,
+      "lon": -99.654,
+      "nombre": "Cosmovitral"
+    },
+    {
+      "id": 4,
+      "lat": 19.285,
+      "lon": -99.655,
+      "nombre": "Alameda Central"
+    },
+    {
+      "id": 5,
+      "lat": 19.28,
+      "lon": -99.66,
+      "nombre": "Estadio Nemesio Diez"
+    },
+    {
+      "id": 6,
+      "lat": 19.282,
+      "lon": -99.645,
+      "nombre": "Terminal de Autobuses"
+    },
+    {
+      "id": 7,
+      "lat": 19.295,
+      "lon": -99.65,
+      "nombre": "Hospital General"
+    },
+    {
+      "id": 8,
+      "lat": 19.29,
+      "lon": -99.64,
+      "nombre": "Parque Metropolitano"
+    },
+    {
+      "id": 9,
+      "lat": 19.275,
+      "lon": -99.65,
+      "nombre": "Estación de Bomberos Sur"
+    },
+    {
+      "id": 10,
+      "lat": 19.3,
+      "lon": -99.66,
+      "nombre": "Ciudad Universitaria UAEMex"
+    },
+    {
+      "id": 11,
+      "lat": 19.2855,
+      "lon": -99.648,
+      "nombre": "Mercado Benito Juárez"
+    },
+    {
+      "id": 12,
+      "lat": 19.2895,
+      "lon": -99.662,
+      "nombre": "Teatro Morelos"
+    },
+    {
+      "id": 13,
+      "lat": 19.297,
+      "lon": -99.655,
+      "nombre": "Plaza Sendero"
+    },
+    {
+      "id": 14,
+      "lat": 19.278,
+      "lon": -99.652,
+      "nombre": "Cruz Roja"
+    },
+    {
+      "id": 15,
+      "lat": 19.293,
+      "lon": -99.665,
+      "nombre": "Museo de Bellas Artes"
+    }
+  ],
+  "calles": [
+    {
+      "origen": 1,
+      "destino": 2,
+      "distancia": 250.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 1,
+      "destino": 3,
+      "distancia": 600.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 2,
+      "destino": 4,
+      "distancia": 800.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 3,
+      "destino": 4,
+      "distancia": 750.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 4,
+      "destino": 5,
+      "distancia": 1200.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 3,
+      "destino": 6,
+      "distancia": 1500.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 4,
+      "destino": 6,
+      "distancia": 1100.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 1,
+      "destino": 7,
+      "distancia": 900.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 7,
+      "destino": 13,
+      "distancia": 1500.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 2,
+      "destino": 12,
+      "distancia": 400.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 12,
+      "destino": 10,
+      "distancia": 2200.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 10,
+      "destino": 15,
+      "distancia": 1300.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 15,
+      "destino": 1,
+      "distancia": 850.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 6,
+      "destino": 8,
+      "distancia": 1400.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 8,
+      "destino": 3,
+      "distancia": 1600.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 4,
+      "destino": 11,
+      "distancia": 650.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 11,
+      "destino": 6,
+      "distancia": 500.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 5,
+      "destino": 14,
+      "distancia": 800.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 14,
+      "destino": 9,
+      "distancia": 450.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 9,
+      "destino": 6,
+      "distancia": 2100.0,
+      "un_sentido": true
+    },
+    {
+      "origen": 14,
+      "destino": 4,
+      "distancia": 1300.0,
+      "un_sentido": false
+    },
+    {
+      "origen": 7,
+      "destino": 1,
+      "distancia": 950.0,
+      "un_sentido": true
+    }
+  ],
+  "capacidades": [
+    {
+      "origen": 1,
+      "destino": 2,
+      "capacidad": 1800
+    },
+    {
+      "origen": 2,
+      "destino": 1,
+      "capacidad": 1200
+    },
+    {
+      "origen": 1,
+      "destino": 3,
+      "capacidad": 2000
+    },
+    {
+      "origen": 2,
+      "destino": 4,
+      "capacidad": 2800
+    },
+    {
+      "origen": 4,
+      "destino": 2,
+      "capacidad": 900
+    },
+    {
+      "origen": 3,
+      "destino": 4,
+      "capacidad": 1000
+    },
+    {
+      "origen": 4,
+      "destino": 3,
+      "capacidad": 2500
+    },
+    {
+      "origen": 4,
+      "destino": 5,
+      "capacidad": 1100
+    },
+    {
+      "origen": 3,
+      "destino": 6,
+      "capacidad": 1900
+    },
+    {
+      "origen": 6,
+      "destino": 3,
+      "capacidad": 2600
+    },
+    {
+      "origen": 4,
+      "destino": 6,
+      "capacidad": 900
+    },
+    {
+      "origen": 6,
+      "destino": 4,
+      "capacidad": 2400
+    },
+    {
+      "origen": 1,
+      "destino": 7,
+      "capacidad": 1400
+    },
+    {
+      "origen": 7,
+      "destino": 13,
+      "capacidad": 900
+    },
+    {
+      "origen": 13,
+      "destino": 7,
+      "capacidad": 1000
+    },
+    {
+      "origen": 2,
+      "destino": 12,
+      "capacidad": 2100
+    },
+    {
+      "origen": 12,
+      "destino": 2,
+      "capacidad": 2100
+    },
+    {
+      "origen": 12,
+      "destino": 10,
+      "capacidad": 1000
+    },
+    {
+      "origen": 10,
+      "destino": 15,
+      "capacidad": 1500
+    },
+    {
+      "origen": 15,
+      "destino": 10,
+      "capacidad": 1000
+    },
+    {
+      "origen": 15,
+      "destino": 1,
+      "capacidad": 2500
+    },
+    {
+      "origen": 1,
+      "destino": 15,
+      "capacidad": 2100
+    },
+    {
+      "origen": 6,
+      "destino": 8,
+      "capacidad": 900
+    },
+    {
+      "origen": 8,
+      "destino": 6,
+      "capacidad": 2600
+    },
+    {
+      "origen": 8,
+      "destino": 3,
+      "capacidad": 1100
+    },
+    {
+      "origen": 4,
+      "destino": 11,
+      "capacidad": 1500
+    },
+    {
+      "origen": 11,
+      "destino": 4,
+      "capacidad": 2800
+    },
+    {
+      "origen": 11,
+      "destino": 6,
+      "capacidad": 2800
+    },
+    {
+      "origen": 6,
+      "destino": 11,
+      "capacidad": 2600
+    },
+    {
+      "origen": 5,
+      "destino": 14,
+      "capacidad": 900
+    },
+    {
+      "origen": 14,
+      "destino": 5,
+      "capacidad": 2600
+    },
+    {
+      "origen": 14,
+      "destino": 9,
+      "capacidad": 2600
+    },
+    {
+      "origen": 9,
+      "destino": 14,
+      "capacidad": 2000
+    },
+    {
+      "origen": 9,
+      "destino": 6,
+      "capacidad": 900
+    },
+    {
+      "origen": 14,
+      "destino": 4,
+      "capacidad": 1500
+    },
+    {
+      "origen": 4,
+      "destino": 14,
+      "capacidad": 900
+    },
+    {
+      "origen": 7,
+      "destino": 1,
+      "capacidad": 2500
+    }
+  ],
+  "obras": [
+    {
+      "origen": 1,
+      "destino": 2,
+      "duracion": 5.0
+    },
+    {
+      "origen": 1,
+      "destino": 3,
+      "duracion": 3.0
+    },
+    {
+      "origen": 2,
+      "destino": 4,
+      "duracion": 6.0
+    },
+    {
+      "origen": 3,
+      "destino": 4,
+      "duracion": 2.0
+    },
+    {
+      "origen": 3,
+      "destino": 5,
+      "duracion": 4.0
+    },
+    {
+      "origen": 4,
+      "destino": 6,
+      "duracion": 3.0
+    },
+    {
+      "origen": 5,
+      "destino": 6,
+      "duracion": 1.0
+    },
+    {
+      "origen": 4,
+      "destino": 7,
+      "duracion": 5.0
+    },
+    {
+      "origen": 6,
+      "destino": 8,
+      "duracion": 2.0
+    },
+    {
+      "origen": 7,
+      "destino": 8,
+      "duracion": 4.0
+    },
+    {
+      "origen": 8,
+      "destino": 9,
+      "duracion": 3.0
+    }
+  ],
+  "suministros": [
+    {
+      "nombre": "Botiquin",
+      "peso": 5,
+      "valor": 60
+    },
+    {
+      "nombre": "Agua 20L",
+      "peso": 20,
+      "valor": 80
+    },
+    {
+      "nombre": "Comida",
+      "peso": 15,
+      "valor": 50
+    },
+    {
+      "nombre": "Mantas",
+      "peso": 8,
+      "valor": 30
+    },
+    {
+      "nombre": "Radios",
+      "peso": 3,
+      "valor": 45
+    },
+    {
+      "nombre": "Generador",
+      "peso": 25,
+      "valor": 100
+    },
+    {
+      "nombre": "Linternas",
+      "peso": 2,
+      "valor": 20
+    },
+    {
+      "nombre": "Cuerdas",
+      "peso": 6,
+      "valor": 25
+    },
+    {
+      "nombre": "Cascos",
+      "peso": 4,
+      "valor": 35
+    },
+    {
+      "nombre": "Camilla",
+      "peso": 10,
+      "valor": 70
+    },
+    {
+      "nombre": "Medicinas",
+      "peso": 4,
+      "valor": 90
+    },
+    {
+      "nombre": "Tiendas",
+      "peso": 18,
+      "valor": 55
+    }
+  ]
+}
