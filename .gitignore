@@ -1,0 +1,9 @@
+urban_os
+correr_pruebas
+generar_stress
+*.exe
+*.o
+salida/
+datos/traffic_logs.txt
+datos_stress/
+.vscode/

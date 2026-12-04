@@ -1,0 +1,15 @@
+name: Pruebas
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar y correr las pruebas
+        run: make pruebas
+      - name: Compilar el programa
+        run: if [ -f src/main.cpp ]; then make urban_os; fi
